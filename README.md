@@ -47,7 +47,7 @@ Keep a free cell available when possible: temporary space is also the capacity t
 
 ## Progress and challenge links
 
-The current deal, time, hint count, preferences, and puzzle bests are saved locally when allowed. Undo history is session-only, and there is no cross-device account sync. Share [deal 12345](https://halloween-freecell.crazy3d.org/?deal=12345) or [Lantern Rescue 1](https://halloween-freecell.crazy3d.org/?puzzle=1); puzzle values 2 and 3 select the other endgames. Sharing includes actual results and falls back to visible copyable text.
+The current deal, time, hint count, preferences, and puzzle bests are saved locally when allowed. Undo history is session-only, and there is no cross-device account sync. Share [deal 12345](https://crazy3d.org/embed/halloween-freecell/?deal=12345) or [Lantern Rescue 1](https://crazy3d.org/embed/halloween-freecell/?puzzle=1); puzzle values 2 and 3 select the other endgames. Sharing includes actual results and falls back to visible copyable text.
 
 ## Screenshots and video
 
@@ -55,7 +55,7 @@ The current deal, time, hint count, preferences, and puzzle bests are saved loca
 
 Actual game screenshot from a compact browser iframe; this demonstrates the small-window layout, not a physical-phone test.
 
-[Video player and transcript](https://halloween-freecell.crazy3d.org/intro.html) · [Download the MP4](docs/media/intro.mp4)
+[Video player and transcript](https://crazy3d.org/embed/halloween-freecell/intro.html) · [Download the MP4](docs/media/intro.mp4)
 
 The **24-second silent introduction** combines actual screenshots and captions. It is a visual tour, not continuous gameplay footage or an audio demonstration.
 
@@ -91,10 +91,10 @@ npm test
 
 The Node suites check complete decks, capacity, reversible foundations, puzzle solutions, drag/drop and edge scrolling, cancelled gestures, full-win proof, Stop, batch Undo, reduced motion, and stale callback rejection. They complement live browser review.
 
-Player page: [Play on Crazy3D](https://crazy3d.org/halloween-freecell). For embedding, use the direct game URL `https://halloween-freecell.crazy3d.org/?embed=1`, not the Crazy3D page. Keep the iframe example below on the game subdomain.
+Player page: [Play on Crazy3D](https://crazy3d.org/halloween-freecell). For embedding, use the direct game URL `https://crazy3d.org/embed/halloween-freecell/?embed=1`, not the Crazy3D page.
 
 ```html
-<iframe src="https://halloween-freecell.crazy3d.org/?embed=1"
+<iframe src="https://crazy3d.org/embed/halloween-freecell/?embed=1"
   title="Haunted FreeCell"
   style="display:block;width:100%;height:654px;border:0"
   allow="fullscreen" allowfullscreen></iframe>
