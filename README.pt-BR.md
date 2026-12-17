@@ -47,7 +47,7 @@ Tente manter uma célula livre: além de guardar uma carta, ela aumenta a capaci
 
 ## Progresso e links de desafios
 
-Quando permitido, posição, tempo, dicas, preferências e melhores resultados ficam salvos localmente. O histórico de desfazer dura só a sessão; não há conta sincronizada. Compartilhe a [partida 12345](https://halloween-freecell.crazy3d.org/?deal=12345) ou o [resgate 1](https://halloween-freecell.crazy3d.org/?puzzle=1); os valores 2 e 3 abrem os outros. O compartilhamento usa resultados reais e mostra texto copiável se necessário.
+Quando permitido, posição, tempo, dicas, preferências e melhores resultados ficam salvos localmente. O histórico de desfazer dura só a sessão; não há conta sincronizada. Compartilhe a [partida 12345](https://crazy3d.org/embed/halloween-freecell/?deal=12345) ou o [resgate 1](https://crazy3d.org/embed/halloween-freecell/?puzzle=1); os valores 2 e 3 abrem os outros. O compartilhamento usa resultados reais e mostra texto copiável se necessário.
 
 ## Capturas de tela e vídeo de apresentação
 
@@ -55,7 +55,7 @@ Quando permitido, posição, tempo, dicas, preferências e melhores resultados f
 
 Captura real em um iframe compacto. Ela mostra o layout em uma janela pequena, não um teste em celular físico.
 
-[Player de vídeo e transcrição](https://halloween-freecell.crazy3d.org/intro.html) · [Baixar o MP4](docs/media/intro.mp4)
+[Player de vídeo e transcrição](https://crazy3d.org/embed/halloween-freecell/intro.html) · [Baixar o MP4](docs/media/intro.mp4)
 
 A **apresentação de 24 segundos, sem áudio**, combina capturas reais e legendas. É um passeio visual, não uma partida gravada continuamente nem uma demonstração sonora.
 
@@ -91,10 +91,10 @@ npm test
 
 Os testes de Node cobrem baralhos completos, capacidade, fundações reversíveis, soluções, arrasto e rolagem de borda, gestos cancelados, prova de final, Stop, Undo por lote, movimento reduzido e callbacks antigos. Eles complementam a revisão no navegador.
 
-Página para jogar: [Jogar na Crazy3D](https://crazy3d.org/halloween-freecell). Para incorporar o jogo, use o endereço direto `https://halloween-freecell.crazy3d.org/?embed=1`, não a página da Crazy3D. O exemplo de iframe abaixo mantém o subdomínio do jogo.
+Página para jogar: [Jogar na Crazy3D](https://crazy3d.org/halloween-freecell). Para incorporar o jogo, use o endereço direto `https://crazy3d.org/embed/halloween-freecell/?embed=1`, não a página da Crazy3D.
 
 ```html
-<iframe src="https://halloween-freecell.crazy3d.org/?embed=1"
+<iframe src="https://crazy3d.org/embed/halloween-freecell/?embed=1"
   title="Haunted FreeCell"
   style="display:block;width:100%;height:654px;border:0"
   allow="fullscreen" allowfullscreen></iframe>

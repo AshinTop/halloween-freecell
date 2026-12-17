@@ -47,7 +47,7 @@ README 提供五种语言版本。**游戏界面目前仅支持英语和简体�
 
 ## 存档与挑战链接
 
-存储可用时，当前牌局、用时、提示数、偏好和残局最佳成绩保留在本地。撤销历史仅属于本次页面会话，没有跨设备账号同步。可分享[经典牌局 12345](https://halloween-freecell.crazy3d.org/?deal=12345)或[灯笼救援 1](https://halloween-freecell.crazy3d.org/?puzzle=1)，把 puzzle 改成 2、3 可打开另外两关。分享采用实际结果；复制功能不可用时显示文字。
+存储可用时，当前牌局、用时、提示数、偏好和残局最佳成绩保留在本地。撤销历史仅属于本次页面会话，没有跨设备账号同步。可分享[经典牌局 12345](https://crazy3d.org/embed/halloween-freecell/?deal=12345)或[灯笼救援 1](https://crazy3d.org/embed/halloween-freecell/?puzzle=1)，把 puzzle 改成 2、3 可打开另外两关。分享采用实际结果；复制功能不可用时显示文字。
 
 ## 实机界面截图与视频介绍
 
@@ -55,7 +55,7 @@ README 提供五种语言版本。**游戏界面目前仅支持英语和简体�
 
 实际游戏在紧凑浏览器 iframe 中的截图，用于展示小窗口布局，不代表实体手机测试。
 
-[打开视频播放器与文字介绍](https://halloween-freecell.crazy3d.org/intro.html) · [下载 MP4](docs/media/intro.mp4)
+[打开视频播放器与文字介绍](https://crazy3d.org/embed/halloween-freecell/intro.html) · [下载 MP4](docs/media/intro.mp4)
 
 **24 秒无声介绍视频**由真实游戏截图与字幕编排而成，用于介绍画面与玩法，并非连续操作录像或音效演示。
 
@@ -91,10 +91,10 @@ npm test
 
 Node 检查涵盖整副牌守恒、中转容量、收牌区可逆性、残局解法、拖放与边缘滚动、手势取消、完整胜利证明、停止、整批撤销、减少动态效果和过期回调隔离。它们与实际浏览器验收互相补充。
 
-玩家页面：[在 Crazy3D 游玩](https://crazy3d.org/halloween-freecell)。嵌入时使用游戏直连地址 `https://halloween-freecell.crazy3d.org/?embed=1`，不要把 Crazy3D 游戏介绍页用作 iframe；下方示例保留游戏子域名。
+玩家页面：[在 Crazy3D 游玩](https://crazy3d.org/halloween-freecell)。嵌入时使用游戏直连地址 `https://crazy3d.org/embed/halloween-freecell/?embed=1`，不要把 Crazy3D 游戏介绍页用作 iframe；
 
 ```html
-<iframe src="https://halloween-freecell.crazy3d.org/?embed=1"
+<iframe src="https://crazy3d.org/embed/halloween-freecell/?embed=1"
   title="Haunted FreeCell"
   style="display:block;width:100%;height:654px;border:0"
   allow="fullscreen" allowfullscreen></iframe>

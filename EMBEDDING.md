@@ -3,12 +3,12 @@
 ## Player page and iframe source / 玩家页面与嵌入地址
 
 - Player page / 玩家页面: [Crazy3D](https://crazy3d.org/halloween-freecell)
-- Iframe source / iframe 地址: `https://halloween-freecell.crazy3d.org/?embed=1`
+- Iframe source / iframe 地址: `https://crazy3d.org/embed/halloween-freecell/?embed=1`
 
 Use the game subdomain for iframe embedding, not the Crazy3D player page. 游戏嵌入请使用上面的独立子域名，不要嵌入 Crazy3D 游戏页面。
 
 
-The live Cloudflare entry point is https://halloween-freecell.crazy3d.org/. For another host, serve the repository root as a static HTTP(S) directory. It includes all artwork, audio synthesis and game logic, with no CDN, server, login or third-party game iframe.
+The live Cloudflare entry point is https://crazy3d.org/embed/halloween-freecell/. For another host, serve the repository root as a static HTTP(S) directory. It includes all artwork, audio synthesis and game logic, with no CDN, server, login or third-party game iframe.
 
 ## Automatic viewport layout
 
@@ -36,7 +36,7 @@ Example for the host's desktop game area:
 ```html
 <div style="position:relative;width:100%;height:654px;overflow:hidden">
   <iframe
-    src="https://halloween-freecell.crazy3d.org/"
+    src="https://crazy3d.org/embed/halloween-freecell/"
     title="Haunted FreeCell"
     style="position:absolute;inset:0;width:100%;height:100%;border:0"
     scrolling="no"

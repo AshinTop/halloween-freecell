@@ -47,7 +47,7 @@ Lantern Rescue の **The West Tower、The Moonlight Ball、The Last Candle** も
 
 ## 記録とチャレンジの共有
 
-保存が許可されていれば、現在の配り、時間、ヒント数、設定、パズルの自己ベストをローカルに残します。Undo 履歴はそのページのセッションのみで、端末間の同期はありません。[配り番号12345](https://halloween-freecell.crazy3d.org/?deal=12345)や[救出問題1](https://halloween-freecell.crazy3d.org/?puzzle=1)を共有でき、puzzle の 2・3 で残りを開けます。共有は実際の結果を使い、コピーできないときは文字を表示します。
+保存が許可されていれば、現在の配り、時間、ヒント数、設定、パズルの自己ベストをローカルに残します。Undo 履歴はそのページのセッションのみで、端末間の同期はありません。[配り番号12345](https://crazy3d.org/embed/halloween-freecell/?deal=12345)や[救出問題1](https://crazy3d.org/embed/halloween-freecell/?puzzle=1)を共有でき、puzzle の 2・3 で残りを開けます。共有は実際の結果を使い、コピーできないときは文字を表示します。
 
 ## 画面と紹介動画
 
@@ -55,7 +55,7 @@ Lantern Rescue の **The West Tower、The Moonlight Ball、The Last Candle** も
 
 実際のゲームを小さなブラウザー iframe で撮影した画面です。小窓の配置を示すもので、実機スマートフォンの検証ではありません。
 
-[動画プレーヤーと説明文](https://halloween-freecell.crazy3d.org/intro.html) · [MP4 をダウンロード](docs/media/intro.mp4)
+[動画プレーヤーと説明文](https://crazy3d.org/embed/halloween-freecell/intro.html) · [MP4 をダウンロード](docs/media/intro.mp4)
 
 **24秒の無音紹介動画**は、実際のスクリーンショットと字幕を組み合わせています。連続プレイの録画や効果音の試聴ではなく、画面と遊び方の紹介です。
 
@@ -91,10 +91,10 @@ npm test
 
 Node のチェックは、全52枚の保持、移動容量、組札からの戻し、パズル解法、ドラッグと端のスクロール、取消、完全な終盤証明、Stop、一括 Undo、動きの削減、古いコールバックの隔離を確認します。ブラウザーの操作確認と併せて使うものです。
 
-プレイヤー向けページ：[Crazy3D で遊ぶ](https://crazy3d.org/halloween-freecell)。埋め込みには Crazy3D の紹介ページではなく、ゲームの直接 URL `https://halloween-freecell.crazy3d.org/?embed=1` を使用してください。下の iframe 例ではゲームのサブドメインを使用しています。
+プレイヤー向けページ：[Crazy3D で遊ぶ](https://crazy3d.org/halloween-freecell)。埋め込みには Crazy3D の紹介ページではなく、ゲームの直接 URL `https://crazy3d.org/embed/halloween-freecell/?embed=1` を使用してください。
 
 ```html
-<iframe src="https://halloween-freecell.crazy3d.org/?embed=1"
+<iframe src="https://crazy3d.org/embed/halloween-freecell/?embed=1"
   title="Haunted FreeCell"
   style="display:block;width:100%;height:654px;border:0"
   allow="fullscreen" allowfullscreen></iframe>

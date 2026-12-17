@@ -47,7 +47,7 @@ Conservar una celda libre ayuda más de lo que parece: también determina cuánt
 
 ## Progreso y enlaces de desafío
 
-Si se permite, se guardan localmente posición, tiempo, pistas, preferencias y mejores resultados. El historial de deshacer solo dura la sesión; no hay cuentas sincronizadas. Comparte el [reparto 12345](https://halloween-freecell.crazy3d.org/?deal=12345) o el [rescate 1](https://halloween-freecell.crazy3d.org/?puzzle=1); los valores 2 y 3 abren los otros. Compartir usa resultados reales y ofrece texto visible si no puede copiar.
+Si se permite, se guardan localmente posición, tiempo, pistas, preferencias y mejores resultados. El historial de deshacer solo dura la sesión; no hay cuentas sincronizadas. Comparte el [reparto 12345](https://crazy3d.org/embed/halloween-freecell/?deal=12345) o el [rescate 1](https://crazy3d.org/embed/halloween-freecell/?puzzle=1); los valores 2 y 3 abren los otros. Compartir usa resultados reales y ofrece texto visible si no puede copiar.
 
 ## Capturas y presentación en vídeo
 
@@ -55,7 +55,7 @@ Si se permite, se guardan localmente posición, tiempo, pistas, preferencias y m
 
 Captura real dentro de un iframe compacto. Muestra la distribución en una ventana pequeña, no una prueba en un teléfono físico.
 
-[Reproductor y transcripción](https://halloween-freecell.crazy3d.org/intro.html) · [Descargar el MP4](docs/media/intro.mp4)
+[Reproductor y transcripción](https://crazy3d.org/embed/halloween-freecell/intro.html) · [Descargar el MP4](docs/media/intro.mp4)
 
 La **presentación de 24 segundos, sin sonido**, combina capturas reales y rótulos. Es un recorrido visual, no una partida grabada de forma continua ni una muestra de audio.
 
@@ -91,10 +91,10 @@ npm test
 
 Las pruebas de Node cubren mazos, capacidad, bases reversibles, soluciones, arrastre y desplazamiento por bordes, gestos cancelados, demostración del final, Stop, Undo por lote, movimiento reducido y callbacks obsoletos. Complementan la revisión del navegador.
 
-Página para jugar: [Jugar en Crazy3D](https://crazy3d.org/halloween-freecell). Para incrustar el juego, utiliza la URL directa `https://halloween-freecell.crazy3d.org/?embed=1`, no la página de Crazy3D. El ejemplo de iframe de abajo conserva el subdominio del juego.
+Página para jugar: [Jugar en Crazy3D](https://crazy3d.org/halloween-freecell). Para incrustar el juego, utiliza la URL directa `https://crazy3d.org/embed/halloween-freecell/?embed=1`, no la página de Crazy3D. El ejemplo de iframe de abajo
 
 ```html
-<iframe src="https://halloween-freecell.crazy3d.org/?embed=1"
+<iframe src="https://crazy3d.org/embed/halloween-freecell/?embed=1"
   title="Haunted FreeCell"
   style="display:block;width:100%;height:654px;border:0"
   allow="fullscreen" allowfullscreen></iframe>
